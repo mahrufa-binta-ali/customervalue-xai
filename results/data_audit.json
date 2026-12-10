@@ -1,0 +1,10 @@
+{
+  "raw_rows": 541909,
+  "missing_customer_rows": 135080,
+  "excluded_rows": 135120,
+  "exact_duplicate_rows_retained": 5270,
+  "retained_rows": 406789,
+  "purchase_rows": 397884,
+  "return_or_cancellation_rows": 8905,
+  "customers": 4371
+}
