@@ -42,17 +42,7 @@ Each prediction concerns customers with at least one positive purchase during th
 
 Outcome windows do not overlap. Model settings are fixed; validation is used only for monitoring, not hyperparameter selection. Historical observations can overlap across snapshots, as would be expected in recurring operational forecasts.
 
-```mermaid
-flowchart TD
-    A[Retail invoice history] --> B[Clean purchases and reversals]
-    B --> C[90-day customer snapshots]
-    C --> D[Chronological training / validation / test]
-    D --> E[Revenue and repeat-purchase forecasts]
-    D --> F[Training-defined customer segments]
-    E --> G[TreeSHAP explanations]
-    E --> H[Budget-constrained campaign scenarios]
-    F --> H
-```
+![CustomerValue-XAI chronological analytics workflow](assets/analytics-workflow.svg)
 
 ### Models and metrics
 
