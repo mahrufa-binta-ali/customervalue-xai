@@ -69,7 +69,7 @@ python -m pytest -q
 python run.py
 ```
 
-If the download fails, download and extract the workbook from the official dataset page, save it as `data/online_retail.xlsx`, then run `python run.py --data data/online_retail.xlsx`. CSV with the original column names is also accepted. Do not commit `data/`.
+If the download fails, download and extract the workbook from the official dataset page, save it as `data/online_retail.xlsx`, then run `python run.py --data data/online_retail.xlsx`. CSV with the original column names is also accepted. Do not commit `data/`. The committed benchmark is already documented below. If you rerun the experiment, `python publish_results.py` generates a separate `results/BENCHMARK_REPORT.md` without replacing the curated README; `python render_decision_charts.py` refreshes the three supplemental decision charts. Reconcile any changed numerical findings manually before publishing.
 
 ## Results
 
